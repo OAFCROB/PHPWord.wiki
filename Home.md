@@ -1,1 +1,1 @@
-This wiki will be used (mostly) to document PHPWord roadmap and design. Visit [Read the Docs](http://phpword.readthedocs.org/) for developer's documentation or [github.io](http://phpoffice.github.io/PHPWord/docs/master/) for API documentation.
+This is a fork of the original PHPWord because at the time it the original repo was unable to handle photos and various other task that I needed. 
